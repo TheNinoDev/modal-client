@@ -36,7 +36,7 @@ export class SandboxSnapshot {
     if (this.#isV2 !== undefined) {
       return;
     }
-    // hydration doesn't actually do much apart from validating the existance of the id
+    // hydration doesn't actually do much apart from validating the existence of the id
     // which is implicitly done by trying to start a sandbox from the snapshot as well
     const resp = await this.#client.cpClient.sandboxSnapshotGet({
       snapshotId: this.snapshotId,
